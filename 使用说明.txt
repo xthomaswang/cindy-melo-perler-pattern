@@ -1,0 +1,19 @@
+Cindy + Melo 拼豆图纸（Google × NYC）
+
+主文件：pindou_cindy_melo_interactive.html
+  双击即可离线打开。可缩放、筛选颜色、查询坐标、点击标记进度和打印 30×30 分区。
+
+准确尺寸：90 列 × 105 行 = 9450 颗
+颜色数量：23 种 MARD 色号
+实际成品：按 5 mm 中心距估算约 45 × 52.5 cm
+
+CSV 文件：
+  pindou_matrix_90x105.csv              完整矩阵
+  pindou_positions_all_9450.csv         逐颗坐标
+  pindou_color_counts_and_purchase.csv  准确数量和建议准备量
+  pindou_row_ranges.csv                 每色逐行连续区间
+
+验证：verification.json
+矩阵 SHA-256：624ab027a9483df3bb42990437e99ec49b310437ba6c2509eb731c29801bfb26
+
+重要：准确数量是严格施工数量；建议准备量为每色多 5%，且至少多 10 颗，用于丢失、色差和熔烫损耗。

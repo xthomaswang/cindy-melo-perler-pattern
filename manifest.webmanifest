@@ -1,0 +1,22 @@
+{
+  "name": "Cindy + Melo 拼豆施工图",
+  "short_name": "拼豆图纸",
+  "description": "90×105 按颜色施工、坐标查询和进度记录",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbfaf7",
+  "theme_color": "#1f7257",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

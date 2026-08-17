@@ -1,0 +1,84 @@
+{
+  "status": "PASS",
+  "authoritative_source": "/Users/tuomasier/Downloads/18E82924-1B44-4A5C-A6D2-9C1B69A8DC8A.PNG",
+  "reference_artwork": "/Users/tuomasier/Downloads/8DC1BFE6-0D82-45C4-A0B8-3F44E2E19F1F.PNG",
+  "grid": {
+    "columns": 90,
+    "rows": 105,
+    "cells": 9450
+  },
+  "beads": {
+    "non_empty": 9450,
+    "all_cells_filled": true
+  },
+  "colors": {
+    "unique": 23,
+    "counts_sum": 9450
+  },
+  "algorithm": {
+    "sampling": "3x3 median at each rendered bead center",
+    "palette": "Zippland/perler-beads colorSystemMapping.json, MARD codes",
+    "distance": "Oklab, ported from src/utils/pixelation.ts",
+    "global_merge": "frequency-first, ported from src/app/page.tsx",
+    "initial_palette_colors": 170,
+    "merged_palette_colors": 23,
+    "oklab_distance_mean": 5.1985,
+    "oklab_distance_median": 4.6993,
+    "oklab_distance_p95": 10.587,
+    "merge_threshold": 10.5
+  },
+  "assertions": {
+    "matrix_shape_is_105x90": true,
+    "coordinate_count_is_9450": true,
+    "counts_sum_is_9450": true,
+    "unique_colors_is_23": true,
+    "all_codes_exist_in_mard_mapping": true,
+    "every_coordinate_has_one_code": true,
+    "matrix_csv_roundtrip_matches": true,
+    "positions_csv_has_9450_unique_coordinates": true,
+    "positions_csv_counts_match": true,
+    "html_embeds_verified_matrix_hash": true
+  },
+  "sha256": {
+    "canonical_matrix_utf8_no_bom": "624ab027a9483df3bb42990437e99ec49b310437ba6c2509eb731c29801bfb26",
+    "source_bead_preview": "cd9d232af573aee935c097787a9769cb3091774143f826c166028bab7628d71a",
+    "palette_mapping": "eb24997c62073e68f5c821a86f2f4ec75cc19825bec90b812f4dca4a61c75047",
+    "pindou_cindy_melo_interactive.html": "bda7fb6b40b5ce4ac56b610f3cc0cfe8ee0d362baaa8bfab1005f5a553727e00",
+    "pindou_matrix_90x105.csv": "0c00adb4209135d1bf172e7da0add882de8d30bbb122c4c7a08504ce20c6a16d",
+    "pindou_positions_all_9450.csv": "9f3af87f4de839bb6314c5b146d5a7d41519f6ba769c1f278ad0a6d406736ebd",
+    "pindou_color_counts_and_purchase.csv": "3cebbfbb241d2370ec085be843b8449e4f856a357a6c96109d1a6ebbee79caaf",
+    "pindou_row_ranges.csv": "4701f85d082479335c3e4975d060898bd56a29775a14b02acea3aa9b18fc6816",
+    "pindou_preview_23colors.png": "aacefa56137002ee3cd69ea14552e182f63aa15bc2bdf8bf325b1618f8f7e241",
+    "pindou_bead_preview_23colors.png": "9715e9c766021787a15e90c8090a442ce842e2e8f017b6349ed858505ff7add0",
+    "icon-192.png": "eff3f2506aa26e8c820f97d00ce4401d8d788a7c05dd3acebf68df0fba8bdc1c",
+    "icon-512.png": "84d7b20feec0b5db961648b6a56a0dc844aa2618623c17e00efdf1a85bae0d24",
+    "manifest.webmanifest": "5fbb1d6c0f3b124f0b990af1f8b3c5b0bf37930ed74fef73640ed83672332dce",
+    "sw.js": "663bf26580a4d54cb1a2b430c749d865b66aaa8fdbe056ec3260091ab5ddaafd",
+    "使用说明.txt": "5ce8de614b591d93c3c53391a12a85441706eba6fad2352e6468a7c442d2fb4a"
+  },
+  "color_counts": {
+    "G16": 1986,
+    "H16": 1865,
+    "H04": 1502,
+    "H05": 1052,
+    "C06": 825,
+    "M07": 700,
+    "H07": 452,
+    "P04": 278,
+    "Y04": 201,
+    "G10": 184,
+    "G14": 146,
+    "B12": 59,
+    "F11": 58,
+    "D04": 52,
+    "R25": 25,
+    "B08": 21,
+    "H02": 16,
+    "R01": 13,
+    "C16": 11,
+    "B17": 1,
+    "C19": 1,
+    "P16": 1,
+    "R18": 1
+  }
+}
