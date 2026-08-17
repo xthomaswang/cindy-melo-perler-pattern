@@ -43,7 +43,7 @@
     "canonical_matrix_utf8_no_bom": "624ab027a9483df3bb42990437e99ec49b310437ba6c2509eb731c29801bfb26",
     "source_bead_preview": "cd9d232af573aee935c097787a9769cb3091774143f826c166028bab7628d71a",
     "palette_mapping": "eb24997c62073e68f5c821a86f2f4ec75cc19825bec90b812f4dca4a61c75047",
-    "pindou_cindy_melo_interactive.html": "bda7fb6b40b5ce4ac56b610f3cc0cfe8ee0d362baaa8bfab1005f5a553727e00",
+    "pindou_cindy_melo_interactive.html": "ba9cd3775c92da1c30a1ee6e0810ef2ba2e3e6d4c0d386170a1817e06754c49e",
     "pindou_matrix_90x105.csv": "0c00adb4209135d1bf172e7da0add882de8d30bbb122c4c7a08504ce20c6a16d",
     "pindou_positions_all_9450.csv": "9f3af87f4de839bb6314c5b146d5a7d41519f6ba769c1f278ad0a6d406736ebd",
     "pindou_color_counts_and_purchase.csv": "3cebbfbb241d2370ec085be843b8449e4f856a357a6c96109d1a6ebbee79caaf",
@@ -53,7 +53,7 @@
     "icon-192.png": "eff3f2506aa26e8c820f97d00ce4401d8d788a7c05dd3acebf68df0fba8bdc1c",
     "icon-512.png": "84d7b20feec0b5db961648b6a56a0dc844aa2618623c17e00efdf1a85bae0d24",
     "manifest.webmanifest": "5fbb1d6c0f3b124f0b990af1f8b3c5b0bf37930ed74fef73640ed83672332dce",
-    "sw.js": "663bf26580a4d54cb1a2b430c749d865b66aaa8fdbe056ec3260091ab5ddaafd",
+    "sw.js": "30742441311130c104778766afa1c73ad9ae9ef099457bdf5f297598ca1a51d8",
     "使用说明.txt": "5ce8de614b591d93c3c53391a12a85441706eba6fad2352e6468a7c442d2fb4a"
   },
   "color_counts": {
